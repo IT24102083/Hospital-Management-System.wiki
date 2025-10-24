@@ -292,20 +292,20 @@ Patient Education Provided: _____________
 
 ```
 ┌─────────────────────────────────────────┐
-│ Medical History - John Smith             │
+│ Medical History - John Smith            │
 ├─────────────────────────────────────────┤
 │ [2025-10-24] Regular Checkup            │
-│ Dr. Sarah Wilson                         │
+│ Dr. Sarah Wilson                        │
 │ Diagnosis: Hypertension - controlled    │
 │ [View Details] [View Prescription]      │
 ├─────────────────────────────────────────┤
 │ [2025-09-15] Follow-up Visit            │
-│ Dr. Sarah Wilson                         │
-│ Diagnosis: Hypertension                  │
+│ Dr. Sarah Wilson                        │
+│ Diagnosis: Hypertension                 │
 │ [View Details]                          │
 ├─────────────────────────────────────────┤
 │ [2025-08-10] Initial Consultation       │
-│ Dr. John Carter                          │
+│ Dr. John Carter                         │
 │ Diagnosis: Essential Hypertension       │
 │ [View Details] [View Prescription]      │
 └─────────────────────────────────────────┘
@@ -895,5 +895,5 @@ Esc      : Close Modal
 
 ---
 
-**Questions?** Contact IT Support: it24102083@my.sliit.lk  
+**Questions?** Contact IT Support: kavindusahansilva@gmail.com
 **Last Updated:** 2025-10-24
