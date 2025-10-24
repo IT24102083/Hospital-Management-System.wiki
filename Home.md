@@ -8,7 +8,7 @@ Welcome to the comprehensive documentation for **HealthFirst Hospital Management
 
 ### 🚀 Getting Started
 - [Installation Guide](Installation-Guide) - Set up the system on your machine
-- [Configuration](Configuration) - Configure database, email, and other settings
+- [Configuration](Configuration-Guide) - Configure database, email, and other settings
 - [First Run](First-Run) - Initial setup and data seeding
 
 ### 👥 User Guides
