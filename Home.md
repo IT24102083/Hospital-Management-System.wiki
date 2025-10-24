@@ -1,4 +1,4 @@
-# 🏥 Welcome to HealthFirst Hospital Management System Wiki
+# 🏥 HealthFirst Hospital Management System Wiki
 
 ![HealthFirst Banner](https://img.shields.io/badge/HealthFirst-Hospital_Management-blue?style=for-the-badge)
 
