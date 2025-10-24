@@ -70,15 +70,15 @@ Password: ********
 
 ```
 ┌─────────────────────────────────────────┐
-│ Welcome, John Smith!                     │
+│ Welcome, John Smith!                    │
 ├─────────────────────────────────────────┤
 │ 📅 Upcoming Appointments (2)            │
-│ ├─ Oct 25, 09:00 AM - Dr. Sarah Wilson │
-│ └─ Nov 05, 02:00 PM - Dr. John Carter  │
+│ ├─ Oct 25, 09:00 AM - Dr. Sarah Wilson  │
+│ └─ Nov 05, 02:00 PM - Dr. John Carter   │
 │                                         │
 │ 📋 Recent Medical Records (3)           │
 │ 💊 Active Prescriptions (2)             │
-│ 💰 Pending Invoices: $250.00           │
+│ 💰 Pending Invoices: $250.00            │
 │                                         │
 │ Quick Actions:                          │
 │ [Book Appointment] [Order Medicine]     │
@@ -125,21 +125,21 @@ Choose Department:
 Available Doctors in Cardiology:
 
 ┌─────────────────────────────────────────┐
-│ Dr. Sarah Wilson                         │
-│ ⭐⭐⭐⭐⭐ 4.8/5.0 (124 reviews)          │
-│ Experience: 10 years                     │
-│ Languages: English, Spanish              │
-│ Consultation Fee: $150                   │
-│ [Select Doctor]                          │
+│ Dr. Sarah Wilson                        │
+│ ⭐⭐⭐⭐⭐ 4.8/5.0 (124 reviews)      │
+│ Experience: 10 years                    │
+│ Languages: English, Spanish             │
+│ Consultation Fee: $150                  │
+│ [Select Doctor]                         │
 └─────────────────────────────────────────┘
 
 ┌─────────────────────────────────────────┐
-│ Dr. Michael Chen                         │
-│ ⭐⭐⭐⭐⭐ 4.9/5.0 (98 reviews)           │
-│ Experience: 15 years                     │
-│ Languages: English, Mandarin             │
-│ Consultation Fee: $175                   │
-│ [Select Doctor]                          │
+│ Dr. Michael Chen                        │
+│ ⭐⭐⭐⭐⭐ 4.9/5.0 (98 reviews)      │
+│ Experience: 15 years                    │
+│ Languages: English, Mandarin            │
+│ Consultation Fee: $175                  │
+│ [Select Doctor]                         │
 └─────────────────────────────────────────┘
 ```
 
@@ -226,20 +226,20 @@ Time: 10:00 AM
 ├─────────────────────────────────────────┤
 │ Oct 25, 2025 | 10:00 AM                 │
 │ Dr. Sarah Wilson - Cardiology           │
-│ Type: Follow-up                          │
+│ Type: Follow-up                         │
 │ [View] [Reschedule] [Cancel]            │
 ├─────────────────────────────────────────┤
 │ Nov 05, 2025 | 02:00 PM                 │
 │ Dr. John Carter - General Medicine      │
-│ Type: Consultation                       │
+│ Type: Consultation                      │
 │ [View] [Reschedule] [Cancel]            │
 └─────────────────────────────────────────┘
 
 ┌─────────────────────────────────────────┐
-│ Past Appointments                        │
+│ Past Appointments                       │
 ├─────────────────────────────────────────┤
 │ Oct 15, 2025 | Dr. Sarah Wilson         │
-│ Status: Completed                        │
+│ Status: Completed                       │
 │ [View Details] [View Medical Record]    │
 └─────────────────────────────────────────┘
 ```
@@ -287,7 +287,7 @@ Time: 10:00 AM
 
 ```
 ┌─────────────────────────────────────────┐
-│ Your Medical Records                     │
+│ Your Medical Records                    │
 ├─────────────────────────────────────────┤
 │ [2025-10-15] Regular Checkup            │
 │ Dr. Sarah Wilson - Cardiology           │
@@ -296,7 +296,7 @@ Time: 10:00 AM
 ├─────────────────────────────────────────┤
 │ [2025-09-10] Follow-up Visit            │
 │ Dr. Sarah Wilson - Cardiology           │
-│ Diagnosis: Hypertension                  │
+│ Diagnosis: Hypertension                 │
 │ [View Full Record] [Download PDF]       │
 └─────────────────────────────────────────┘
 ```
@@ -394,25 +394,25 @@ under HIPAA regulations.
 
 ```
 ┌─────────────────────────────────────────┐
-│ Current Medications                      │
+│ Current Medications                     │
 ├─────────────────────────────────────────┤
 │ Lisinopril 10mg                         │
-│ ├─ Prescribed: 2025-10-15              │
-│ ├─ By: Dr. Sarah Wilson                │
-│ ├─ Dosage: 1 tablet once daily         │
-│ ├─ Quantity: 30 tablets                │
-│ ├─ Refills: 2 remaining                │
-│ └─ Expires: 2025-11-15                 │
-│ [View Details] [Request Refill] [Order]│
+│ ├─ Prescribed: 2025-10-15               │
+│ ├─ By: Dr. Sarah Wilson                 │
+│ ├─ Dosage: 1 tablet once daily          │
+│ ├─ Quantity: 30 tablets                 │
+│ ├─ Refills: 2 remaining                 │
+│ └─ Expires: 2025-11-15                  │
+│ [View Details] [Request Refill] [Order] │
 ├─────────────────────────────────────────┤
 │ Metformin 500mg                         │
-│ ├─ Prescribed: 2025-09-10              │
-│ ├─ By: Dr. John Carter                 │
-│ ├─ Dosage: 1 tablet twice daily        │
-│ ├─ Quantity: 60 tablets                │
-│ ├─ Refills: 3 remaining                │
-│ └─ Expires: 2025-10-10                 │
-│ [View Details] [Request Refill] [Order]│
+│ ├─ Prescribed: 2025-09-10               │
+│ ├─ By: Dr. John Carter                  │
+│ ├─ Dosage: 1 tablet twice daily         │
+│ ├─ Quantity: 60 tablets                 │
+│ ├─ Refills: 3 remaining                 │
+│ └─ Expires: 2025-10-10                  │
+│ [View Details] [Request Refill] [Order] │
 └─────────────────────────────────────────┘
 ```
 
@@ -561,19 +561,19 @@ Quantity: [1 ▼]
 
 ```
 ┌─────────────────────────────────────────┐
-│ Your Cart (3 items)                      │
+│ Your Cart (3 items)                     │
 ├─────────────────────────────────────────┤
 │ Paracetamol 500mg                       │
-│ Qty: 2 | $5.99 each | $11.98           │
-│ [Update] [Remove]                        │
+│ Qty: 2 | $5.99 each | $11.98            │
+│ [Update] [Remove]                       │
 ├─────────────────────────────────────────┤
 │ Ibuprofen 200mg                         │
-│ Qty: 1 | $7.99 each | $7.99            │
-│ [Update] [Remove]                        │
+│ Qty: 1 | $7.99 each | $7.99             │
+│ [Update] [Remove]                       │
 ├─────────────────────────────────────────┤
 │ Vitamin C 1000mg                        │
-│ Qty: 1 | $12.99 each | $12.99          │
-│ [Update] [Remove]                        │
+│ Qty: 1 | $12.99 each | $12.99           │
+│ [Update] [Remove]                       │
 ├─────────────────────────────────────────┤
 │ Subtotal:                    $32.96     │
 │ Shipping:                    $5.00      │
@@ -657,16 +657,16 @@ Status: In Transit 📦
 
 ┌─────────────────────────────────────────┐
 │ ✓ Order Placed                          │
-│   October 24, 2025 - 02:30 PM          │
+│   October 24, 2025 - 02:30 PM           │
 ├─────────────────────────────────────────┤
 │ ✓ Payment Confirmed                     │
-│   October 24, 2025 - 02:35 PM          │
+│   October 24, 2025 - 02:35 PM           │
 ├─────────────────────────────────────────┤
 │ ✓ Order Packed                          │
-│   October 24, 2025 - 04:00 PM          │
+│   October 24, 2025 - 04:00 PM           │
 ├─────────────────────────────────────────┤
 │ ● Out for Delivery                      │
-│   October 25, 2025 - 09:00 AM          │
+│   October 25, 2025 - 09:00 AM           │
 ├─────────────────────────────────────────┤
 │ ○ Delivered                             │
 │   Estimated: October 25, 2025           │
@@ -688,7 +688,7 @@ Delivery Partner: FastShip Express
 
 ```
 ┌─────────────────────────────────────────┐
-│ Pending Invoices                         │
+│ Pending Invoices                        │
 ├─────────────────────────────────────────┤
 │ INV-2025-1015-001                       │
 │ Date: October 15, 2025                  │
