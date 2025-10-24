@@ -37,10 +37,10 @@ Complete database schema documentation for HealthFirst Hospital Management Syste
        │                     │                       │
        │                     ▼                       ▼
        │              ┌──────────────┐       ┌─────────────┐
-       │              │Medical Records│       │   Doctors   │
+       │              │MedicalRecords│       │   Doctors   │
        │              └──────────────┘       └─────────────┘
-       │                     │                       │
-       ▼                     ▼                       │
+       │                     │                      │
+       ▼                     ▼                      │
 ┌─────────────┐       ┌──────────────┐              │
 │   Roles     │       │Prescriptions │◄─────────────┘
 └─────────────┘       └──────────────┘
@@ -91,9 +91,9 @@ CREATE TABLE users (
 **Sample Data:**
 ```sql
 INSERT INTO users VALUES
-(1, 'admin', '$2a$10$...', 'admin@hospital.com', 'System', 'Admin', '+1-555-0100', 'ADMIN', TRUE, NOW(), NOW(), NULL),
-(2, 'doctor1', '$2a$10$...', 'sarah.wilson@hospital.com', 'Sarah', 'Wilson', '+1-555-0101', 'DOCTOR', TRUE, NOW(), NOW(), NULL),
-(3, 'patient1', '$2a$10$...', 'john.smith@email.com', 'John', 'Smith', '+1-555-0123', 'PATIENT', TRUE, NOW(), NOW(), NULL);
+(1, 'admin', 'admin', 'admin@hospital.com', 'System', 'Admin', '+1-555-0100', 'ADMIN', TRUE, NOW(), NOW(), NULL),
+(2, 'doctor1', 'doctor1', 'sarah.wilson@hospital.com', 'Sarah', 'Wilson', '+1-555-0101', 'DOCTOR', TRUE, NOW(), NOW(), NULL),
+(3, 'patient1', 'patient1', 'john.smith@email.com', 'John', 'Smith', '+1-555-0123', 'PATIENT', TRUE, NOW(), NOW(), NULL);
 ```
 
 ### 2. patients
